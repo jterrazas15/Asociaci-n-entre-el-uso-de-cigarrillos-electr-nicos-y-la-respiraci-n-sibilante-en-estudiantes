@@ -178,7 +178,6 @@ df %>%
   scale_y_continuous(limits = c(0, 85)) +
   labs(
     title = "Prevalencia de Sibilancias según Días de Vapeo (30 días)",
-    subtitle = "Prueba de tendencia lineal: p = 0.0018",
     x = "Frecuencia de uso en los últimos 30 días",
     y = "Prevalencia de sibilancias (%)"
   ) +
